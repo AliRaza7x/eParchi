@@ -14,7 +14,7 @@ Small independent clinics still keep patient records on paper slips (*parchis*).
 
 > Built for the course *Big Data Fundamentals & Analytics* at Karachi School of Business & Leadership (KSBL).
 
-**[Watch the demo video](docs/eParchi-demo.mp4)** (9 minutes)
+**[Watch the demo video](docs/eParchi-demo.mp4)** (9 minutes) · **[Read the research paper](docs/eParchi-research-paper.pdf)**
 
 ![Patient visits and complaint mix](docs/dashboard-visits.png)
 ![Peak hours and visit frequency](docs/dashboard-peak-hours.png)
@@ -139,7 +139,7 @@ The first command stops everything and keeps your data. The second deletes all d
 
 ```
 eParchi/
-├── docs/                     demo video, screenshots
+├── docs/                     research paper, demo video, screenshots
 ├── docker-compose.yml        PostgreSQL, Kafka, Kafka UI, backend, consumer, Airflow, frontend
 ├── db/init.sql               schema: users, patients, visits, followups, appointments, feedback,
 │                             faqs, audit_log, analytics.events, analytics.daily_stats
