@@ -1,0 +1,11 @@
+node_modules/
+dist/
+__pycache__/
+*.pyc
+.env
+.venv/
+airflow/logs/
+.vscode/
+.idea/
+.DS_Store
+~$*
